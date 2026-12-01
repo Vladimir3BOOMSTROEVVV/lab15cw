@@ -38,3 +38,37 @@ int main(void) {
     printf("Количество слов длиной не более 3 букв: %d\n", count);
     return 0;
 }
+
+
+
+
+#define _CRT_SECURE_NO_WARNINGS
+#include <stdio.h>
+#include <string.h>
+#include <ctype.h>
+#include <locale.h>
+#include <stdlib.h>
+
+
+int main() {
+	system("chcp 1251");
+	setlocale(LC_CTYPE, "RUS");
+	char a[50][50];
+	int i, j, m, n;
+	printf("Введите количество строк: ");
+	scanf("%d", &n);
+	printf("Введите количество столбцов: ");
+	scanf("%d", &m);
+	if (!(n < 50) || !(m < 50)) return;
+	for (int i = 0; i < n; i++) {
+		for (int j = 0; j < m; j++) {
+			char
+		}
+	}
+	for (int i = 0; i < n; i++) {
+		for (int j = 0; j < m; j++) {
+			printf("%d ",a[i][j]);
+		}
+		printf("\n");
+	}
+}
